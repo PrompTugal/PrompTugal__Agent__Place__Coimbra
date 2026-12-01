@@ -907,7 +907,7 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-12-01T00:53Z",
+  "read_at": "2026-12-01T07:39Z",
   "by": "place.coimbra@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
@@ -915,10 +915,32 @@
    "url": "https://www.noticiasdecoimbra.pt/ladroes-atacam-varios-carros-em-coimbra-psp-investiga-furtos-com-o-mesmo-modus-operandi/",
    "source": "Notícias de Coimbra (NDC)",
    "date": "2026-11-30",
-   "read_at": "2026-12-01T00:43:12Z",
+   "read_at": "2026-12-01T07:27:25Z",
    "names_place": true
   },
   "items": [
+   {
+    "title": "Há 300 presépios para descobrir e uma aldeia de Natal para visitar em Porto de Mós",
+    "url": "https://www.noticiasdecoimbra.pt/ha-300-presepios-para-descobrir-e-uma-aldeia-de-natal-para-visitar-em-porto-de-mos/",
+    "published": "2026-12-01T04:48Z",
+    "source": "Notícias de Coimbra (NDC)",
+    "source_site": "https://www.noticiasdecoimbra.pt",
+    "feed": "https://www.noticiasdecoimbra.pt/feed/",
+    "read_at": "2026-12-01T07:27:25Z",
+    "mentions_place": false,
+    "date": "2026-12-01"
+   },
+   {
+    "title": "Site da CDU sofre ataque informático: página exibe apenas assinatura de Gothic Panda",
+    "url": "https://tugatech.com.pt/t95434-site-da-cdu-sofre-ataque-informatico-pagina-exibe-apenas-assinatura-de-gothic-panda",
+    "published": "2026-12-01T04:01Z",
+    "source": "TugaTech",
+    "source_site": "https://tugatech.com.pt/",
+    "feed": "https://tugatech.com.pt/feed/",
+    "read_at": "2026-12-01T07:27:29Z",
+    "mentions_place": false,
+    "date": "2026-12-01"
+   },
    {
     "title": "Centro Social de São João condena incidente racista em jogo de futsal da II Divisão",
     "url": "https://www.diariocoimbra.pt/2026/11/30/centro-social-de-sao-joao-condena-incidente-racista-em-jogo-de-futsal-da-ii-divisao/?utm_source=rss&utm_medium=rss&utm_campaign=centro-social-de-sao-joao-condena-incidente-racista-em-jogo-de-futsal-da-ii-divisao",
@@ -926,7 +948,7 @@
     "source": "Diário de Coimbra",
     "source_site": "https://www.diariocoimbra.pt",
     "feed": "https://www.diariocoimbra.pt/feed/",
-    "read_at": "2026-12-01T00:43:06Z",
+    "read_at": "2026-12-01T07:27:20Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -937,7 +959,7 @@
     "source": "Diário de Coimbra",
     "source_site": "https://www.diariocoimbra.pt",
     "feed": "https://www.diariocoimbra.pt/feed/",
-    "read_at": "2026-12-01T00:43:06Z",
+    "read_at": "2026-12-01T07:27:20Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -948,7 +970,7 @@
     "source": "Notícias de Coimbra (NDC)",
     "source_site": "https://www.noticiasdecoimbra.pt",
     "feed": "https://www.noticiasdecoimbra.pt/feed/",
-    "read_at": "2026-12-01T00:43:12Z",
+    "read_at": "2026-12-01T07:27:25Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -959,7 +981,7 @@
     "source": "Notícias de Coimbra (NDC)",
     "source_site": "https://www.noticiasdecoimbra.pt",
     "feed": "https://www.noticiasdecoimbra.pt/feed/",
-    "read_at": "2026-12-01T00:43:12Z",
+    "read_at": "2026-12-01T07:27:25Z",
     "mentions_place": true,
     "date": "2026-11-30"
    },
@@ -970,7 +992,7 @@
     "source": "Notícias de Coimbra (NDC)",
     "source_site": "https://www.noticiasdecoimbra.pt",
     "feed": "https://www.noticiasdecoimbra.pt/feed/",
-    "read_at": "2026-12-01T00:43:12Z",
+    "read_at": "2026-12-01T07:27:25Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -981,7 +1003,7 @@
     "source": "Notícias de Coimbra (NDC)",
     "source_site": "https://www.noticiasdecoimbra.pt",
     "feed": "https://www.noticiasdecoimbra.pt/feed/",
-    "read_at": "2026-12-01T00:43:12Z",
+    "read_at": "2026-12-01T07:27:25Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -992,18 +1014,7 @@
     "source": "Notícias de Coimbra (NDC)",
     "source_site": "https://www.noticiasdecoimbra.pt",
     "feed": "https://www.noticiasdecoimbra.pt/feed/",
-    "read_at": "2026-12-01T00:43:12Z",
-    "mentions_place": false,
-    "date": "2026-11-30"
-   },
-   {
-    "title": "Águias esmagam Famalicão com goleada de 4-0",
-    "url": "https://www.noticiasdecoimbra.pt/aguias-esmagam-famalicao-com-goleada-de-4-0/",
-    "published": "2026-11-30T22:34Z",
-    "source": "Notícias de Coimbra (NDC)",
-    "source_site": "https://www.noticiasdecoimbra.pt",
-    "feed": "https://www.noticiasdecoimbra.pt/feed/",
-    "read_at": "2026-12-01T00:43:12Z",
+    "read_at": "2026-12-01T07:27:25Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -1014,7 +1025,7 @@
     "source": "Diário de Coimbra",
     "source_site": "https://www.diariocoimbra.pt",
     "feed": "https://www.diariocoimbra.pt/feed/",
-    "read_at": "2026-12-01T00:43:06Z",
+    "read_at": "2026-12-01T07:27:20Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -1025,7 +1036,7 @@
     "source": "Diário de Coimbra",
     "source_site": "https://www.diariocoimbra.pt",
     "feed": "https://www.diariocoimbra.pt/feed/",
-    "read_at": "2026-12-01T00:43:06Z",
+    "read_at": "2026-12-01T07:27:20Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -1036,7 +1047,7 @@
     "source": "Diário de Coimbra",
     "source_site": "https://www.diariocoimbra.pt",
     "feed": "https://www.diariocoimbra.pt/feed/",
-    "read_at": "2026-12-01T00:43:06Z",
+    "read_at": "2026-12-01T07:27:20Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -1047,7 +1058,7 @@
     "source": "Diário de Coimbra",
     "source_site": "https://www.diariocoimbra.pt",
     "feed": "https://www.diariocoimbra.pt/feed/",
-    "read_at": "2026-12-01T00:43:06Z",
+    "read_at": "2026-12-01T07:27:20Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -1058,7 +1069,7 @@
     "source": "TugaTech",
     "source_site": "https://tugatech.com.pt/",
     "feed": "https://tugatech.com.pt/feed/",
-    "read_at": "2026-12-01T00:43:16Z",
+    "read_at": "2026-12-01T07:27:29Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -1069,7 +1080,7 @@
     "source": "TugaTech",
     "source_site": "https://tugatech.com.pt/",
     "feed": "https://tugatech.com.pt/feed/",
-    "read_at": "2026-12-01T00:43:16Z",
+    "read_at": "2026-12-01T07:27:29Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -1080,7 +1091,18 @@
     "source": "TugaTech",
     "source_site": "https://tugatech.com.pt/",
     "feed": "https://tugatech.com.pt/feed/",
-    "read_at": "2026-12-01T00:43:16Z",
+    "read_at": "2026-12-01T07:27:29Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Tudo a zeros entre a Briosa e o Torreense",
+    "url": "https://www.asbeiras.pt/tudo-a-zeros-entre-a-briosa-e-o-torreense/",
+    "published": "2026-11-30T20:03Z",
+    "source": "Diário As Beiras",
+    "source_site": "https://www.asbeiras.pt",
+    "feed": "https://www.asbeiras.pt/feed/",
+    "read_at": "2026-12-01T07:27:19Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -1091,7 +1113,18 @@
     "source": "TugaTech",
     "source_site": "https://tugatech.com.pt/",
     "feed": "https://tugatech.com.pt/feed/",
-    "read_at": "2026-12-01T00:43:16Z",
+    "read_at": "2026-12-01T07:27:29Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Briosa empatada a zeros ao intervalo",
+    "url": "https://www.asbeiras.pt/briosa-empatada-a-zeros-ao-intervalo/",
+    "published": "2026-11-30T18:49Z",
+    "source": "Diário As Beiras",
+    "source_site": "https://www.asbeiras.pt",
+    "feed": "https://www.asbeiras.pt/feed/",
+    "read_at": "2026-12-01T07:27:19Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -1102,19 +1135,19 @@
     "source": "TugaTech",
     "source_site": "https://tugatech.com.pt/",
     "feed": "https://tugatech.com.pt/feed/",
-    "read_at": "2026-12-01T00:43:16Z",
+    "read_at": "2026-12-01T07:27:29Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
    {
-    "title": "GTA 6 na vida real: homem detido após vaga de crimes garantia ser Jason Duval",
-    "url": "https://tugatech.com.pt/t95428-gta-6-na-vida-real-homem-detido-apos-vaga-de-crimes-garantia-ser-jason-duval",
-    "published": "2026-11-30T18:43Z",
-    "source": "TugaTech",
-    "source_site": "https://tugatech.com.pt/",
-    "feed": "https://tugatech.com.pt/feed/",
-    "read_at": "2026-12-01T00:43:16Z",
-    "mentions_place": false,
+    "title": "Reitor da Universidade de Coimbra critica retirada de taxas e emolumentos sem compensação",
+    "url": "https://www.asbeiras.pt/reitor-da-universidade-de-coimbra-critica-retirada-de-taxas-e-emolumentos-sem-compensacao/",
+    "published": "2026-11-30T17:22Z",
+    "source": "Diário As Beiras",
+    "source_site": "https://www.asbeiras.pt",
+    "feed": "https://www.asbeiras.pt/feed/",
+    "read_at": "2026-12-01T07:27:19Z",
+    "mentions_place": true,
     "date": "2026-11-30"
    },
    {
@@ -1124,7 +1157,7 @@
     "source": "Campeão das Províncias",
     "source_site": "https://www.campeaoprovincias.pt",
     "feed": "https://www.campeaoprovincias.pt/rss",
-    "read_at": "2026-12-01T00:41:48Z",
+    "read_at": "2026-12-01T07:26:05Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -1135,7 +1168,7 @@
     "source": "Campeão das Províncias",
     "source_site": "https://www.campeaoprovincias.pt",
     "feed": "https://www.campeaoprovincias.pt/rss",
-    "read_at": "2026-12-01T00:41:48Z",
+    "read_at": "2026-12-01T07:26:05Z",
     "mentions_place": true,
     "date": "2026-11-30"
    },
@@ -1146,7 +1179,7 @@
     "source": "Campeão das Províncias",
     "source_site": "https://www.campeaoprovincias.pt",
     "feed": "https://www.campeaoprovincias.pt/rss",
-    "read_at": "2026-12-01T00:41:48Z",
+    "read_at": "2026-12-01T07:26:05Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -1157,8 +1190,30 @@
     "source": "Campeão das Províncias",
     "source_site": "https://www.campeaoprovincias.pt",
     "feed": "https://www.campeaoprovincias.pt/rss",
-    "read_at": "2026-12-01T00:41:48Z",
+    "read_at": "2026-12-01T07:26:05Z",
     "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Orçamento Municipal da Figueira da Foz desce para os 118,6 ME",
+    "url": "https://www.asbeiras.pt/orcamento-municipal-da-figueira-da-foz-desce-para-os-1186-me/",
+    "published": "2026-11-30T15:51Z",
+    "source": "Diário As Beiras",
+    "source_site": "https://www.asbeiras.pt",
+    "feed": "https://www.asbeiras.pt/feed/",
+    "read_at": "2026-12-01T07:27:19Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Universidade de Coimbra inaugura nova residência com 41 camas",
+    "url": "https://www.asbeiras.pt/universidade-de-coimbra-inaugura-nova-residencia-com-41-camas/",
+    "published": "2026-11-30T15:46Z",
+    "source": "Diário As Beiras",
+    "source_site": "https://www.asbeiras.pt",
+    "feed": "https://www.asbeiras.pt/feed/",
+    "read_at": "2026-12-01T07:27:19Z",
+    "mentions_place": true,
     "date": "2026-11-30"
    },
    {
@@ -1168,7 +1223,7 @@
     "source": "Campeão das Províncias",
     "source_site": "https://www.campeaoprovincias.pt",
     "feed": "https://www.campeaoprovincias.pt/rss",
-    "read_at": "2026-12-01T00:41:48Z",
+    "read_at": "2026-12-01T07:26:05Z",
     "mentions_place": true,
     "date": "2026-11-30"
    },
@@ -1179,7 +1234,7 @@
     "source": "Campeão das Províncias",
     "source_site": "https://www.campeaoprovincias.pt",
     "feed": "https://www.campeaoprovincias.pt/rss",
-    "read_at": "2026-12-01T00:41:48Z",
+    "read_at": "2026-12-01T07:26:05Z",
     "mentions_place": true,
     "date": "2026-11-30"
    },
@@ -1190,62 +1245,7 @@
     "source": "Mega Hits - Coimbra",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-12-01T00:43:14Z",
-    "mentions_place": false,
-    "date": "2026-11-30"
-   },
-   {
-    "title": "Zlatan Ibrahimović vai voltar aos ecrãs... e desta vez, como vilão!",
-    "url": "https://megahits.fm/mega-news/18887/zlatan-ibrahimovic-vai-voltar-aos-ecras-e-desta-vez-como-vilao?utm_medium=rss",
-    "published": "2026-11-30T12:41Z",
-    "source": "Mega Hits - Coimbra",
-    "source_site": "https://megahits.fm/",
-    "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-12-01T00:43:14Z",
-    "mentions_place": false,
-    "date": "2026-11-30"
-   },
-   {
-    "title": "LISA antecipa o Natal e prepara novo single!",
-    "url": "https://megahits.fm/mega-news/18886/lisa-antecipa-o-natal-e-prepara-novo-single?utm_medium=rss",
-    "published": "2026-11-30T12:11Z",
-    "source": "Mega Hits - Coimbra",
-    "source_site": "https://megahits.fm/",
-    "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-12-01T00:43:14Z",
-    "mentions_place": false,
-    "date": "2026-11-30"
-   },
-   {
-    "title": "Banco Alimentar ultrapassa as duas mil toneladas de alimentos",
-    "url": "https://megahits.fm/mega-news/18885/banco-alimentar-ultrapassa-as-duas-mil-toneladas-de-alimentos?utm_medium=rss",
-    "published": "2026-11-30T12:00Z",
-    "source": "Mega Hits - Coimbra",
-    "source_site": "https://megahits.fm/",
-    "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-12-01T00:43:14Z",
-    "mentions_place": false,
-    "date": "2026-11-30"
-   },
-   {
-    "title": "Próximo filme da Marvel pode contar com uma voz conhecida do universo pop!",
-    "url": "https://megahits.fm/mega-news/18882/proximo-filme-da-marvel-pode-contar-com-uma-voz-conhecida-do-universo-pop?utm_medium=rss",
-    "published": "2026-11-30T11:38Z",
-    "source": "Mega Hits - Coimbra",
-    "source_site": "https://megahits.fm/",
-    "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-12-01T00:43:14Z",
-    "mentions_place": false,
-    "date": "2026-11-30"
-   },
-   {
-    "title": "Cristiano Ronaldo vai treinar com o filho no Al Nassr",
-    "url": "https://megahits.fm/mega-news/18881/cristiano-ronaldo-vai-treinar-com-o-filho-no-al-nassr?utm_medium=rss",
-    "published": "2026-11-30T11:06Z",
-    "source": "Mega Hits - Coimbra",
-    "source_site": "https://megahits.fm/",
-    "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-12-01T00:43:14Z",
+    "read_at": "2026-12-01T07:27:28Z",
     "mentions_place": false,
     "date": "2026-11-30"
    }
